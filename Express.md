@@ -31,5 +31,4 @@ function mylogger(req, res, next) {
   next();
 }
 
-app.listen(PORT, () => console.log("サーバーが起動しました"));
-`
+app.listen(PORT, () => console.log("サーバーが起動しました"));`
