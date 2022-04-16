@@ -7,7 +7,7 @@ app.getの第二引数にmyloggerを設定すると、下の例ではルート�
 <img width="613" alt="Screen Shot 2022-04-16 at 0 18 39" src="https://user-images.githubusercontent.com/35888224/163588610-e6820a48-40dd-439b-a310-7dcb5385d67e.png">
 
 
-
+https://postd.cc/setting-up-a-node-js-cluster/
 Clusterモジュールを使った作業
 アプリケーションのクラスタリングは、特に Express プロジェクトのようなwebサーバコードでは、極めて簡単です。下記のとおりに書くだけです。
 
